@@ -1,5 +1,14 @@
 # Payments economics | Comparative research note
 
+## Visual analysis
+
+![Scenario analysis](scenario-chart.svg)
+
+Fictional 1bn volume at three net take rates. This is a unit economics example, not a company comparison.
+
+[Calculation code](analysis.py)
+
+
 **Research date** December 2026 · **Scope** Public information, FY2025 base and selected 2026 updates.
 
 ## Research question
