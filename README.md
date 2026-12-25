@@ -28,3 +28,13 @@ For Visa, review incentives and cross border activity. For Shopify, track gross 
 
 ## Sources
 [Visa FY2025 annual report](https://s29.q4cdn.com/385744025/files/doc_downloads/2025/Visa-Fiscal-2025-Annual-Report.pdf), [Shopify FY2025 results](https://www.shopify.com/news/shopify-q4-2025-financial-results), [Shopify Q3 2026 results](https://www.shopify.com/news/shopify-q3-2026-financial-results), [Stripe 2025 update](https://stripe.com/newsroom/news/stripe-2025-update).
+
+## Research interpretation
+
+**Working view.** Network margins, processor take rates and commerce cash margins measure different layers of the value chain.
+
+**Evidence and calculation.** At a fictional 1bn volume, 7, 10 and 12 basis points yield 0.7m, 1.0m and 1.2m of net revenue before fixed costs.
+
+**Counterargument.** Product mix, pass-through costs and customer concentration can make apparently similar rates incomparable.
+
+**Decision and monitoring.** Only compare normalized net revenue and gross profit after aligning volume definitions and cost treatment.
